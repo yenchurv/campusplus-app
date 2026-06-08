@@ -1,0 +1,27 @@
+# окружение
+venv/
+.venv/
+.env
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# база данных (создаётся при запуске)
+*.db
+*.sqlite3
+app/app.db
+
+# загрузки и бэкапы
+uploads/
+backups/
+
+# среды разработки
+.vscode/
+.idea/
+.claude/
+
+# логи
+server.out.log
+server.err.log
