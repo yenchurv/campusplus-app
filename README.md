@@ -59,7 +59,7 @@ uvicorn main:app --reload
 ### Тестовый вход (администратор)
 
 ```
-логин:  test@qa.qa
+логин:  admin@qa.qa
 пароль: 123123
 ```
 
